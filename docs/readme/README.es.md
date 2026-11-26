@@ -1,0 +1,82 @@
+<p align="center"><a href="../../README.md">English</a> · <a href="README.de.md">Deutsch</a> · <a href="README.cs.md">Čeština</a> · <a href="README.pl.md">Polski</a> · <a href="README.ru.md">Русский</a> · <a href="README.it.md">Italiano</a> · <a href="README.es.md">Español</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ar.md">العربية</a></p>
+
+<h3 align="center">☕ Apoya el desarrollo</h3>
+
+<p align="center">Si disfrutas de LOTRO Imito, puedes apoyar su desarrollo: <strong><a href="https://buymeacoffee.com/mranonymz">Buy Me a Coffee</a></strong> · <strong><a href="https://buy.stripe.com/fZu7sM8Gm4UA2XGaOIbII01">Donar mediante Stripe</a></strong></p>
+
+<table align="center">
+  <tbody><tr>
+    <td align="center"><a href="https://buymeacoffee.com/mranonymz"><img width="180" height="180" alt="Código QR de Buy Me a Coffee" src="../../assets/coffee-qr.png" /></a></td>
+    <td align="center"><a href="https://buy.stripe.com/fZu7sM8Gm4UA2XGaOIbII01"><img width="158" height="180" alt="Código QR para donar mediante Stripe" src="../../assets/stripe-qr.png" /></a></td>
+  </tr></tbody>
+</table>
+
+![LOTRO Imito](../../assets/lotro-imito-banner.png)
+
+<h1 align="center">LOTRO Imito</h1>
+
+<h3 align="center">Tu Tierra Media. Tu personaje. Ahora en Android.</h3>
+
+Juega a **The Lord of the Rings Online** en Android con **Imito Touch UI**. El launcher oficial de LOTRO gestiona las descargas, las actualizaciones, el inicio de sesión y la selección de mundo. No necesitas un PC mientras juegas.
+
+**[Descargar APK](https://github.com/MrAnonymz/LOTRO-Imito/releases/latest)** · **[Últimas notas de la versión](https://github.com/MrAnonymz/LOTRO-Imito/releases/latest)** · **[Todas las versiones](https://github.com/MrAnonymz/LOTRO-Imito/releases)**
+
+> [!IMPORTANT]
+> **¿Has encontrado un error? Abre Ajustes > Informar de un problema en LOTRO Imito.** Describe lo ocurrido; la aplicación adjunta información del dispositivo y envía el informe a GitHub.
+>
+> Si la aplicación no se abre, [crea un informe en GitHub](https://github.com/MrAnonymz/LOTRO-Imito/issues/new/choose). Para sugerencias, participa en las [discusiones](https://github.com/MrAnonymz/LOTRO-Imito/discussions).
+
+## Empieza a jugar
+
+**Requiere Android 12 o posterior, un procesador ARM64, Vulkan y Android de 64 bits.** Usa tu propia cuenta de LOTRO.
+
+1. Instala LOTRO Imito, selecciona tu idioma y sigue la breve introducción.
+2. Toca **JUGAR**. El launcher oficial ya está incluido; no necesitas pasar por un asistente de instalación de Windows.
+3. Deja que el launcher descargue el juego y las **texturas HD**, o usa un cliente copiado del PC desde **Archivos del juego > Elegir cliente**.
+4. Inicia sesión, selecciona tu mundo y elige tu personaje.
+
+Puedes usar otras aplicaciones mientras se descarga el juego; mantén LOTRO Imito en ejecución. Las actualizaciones de la aplicación se ofrecen automáticamente. Toca el nombre o la versión de la aplicación para leer las notas de la versión en tu idioma.
+
+## Funciones y controles
+
+- **Imito Touch UI:** joystick, controles de cámara, chat, bolsas y accesos a los menús de LOTRO. Mueve y cambia el tamaño de los controles para adaptarlos a tu pantalla.
+- **Casillas táctiles:** páginas independientes **A, B y C**. Arrastra habilidades u objetos a las casillas; la configuración del panel se guarda para cada personaje.
+- **Launcher oficial:** descarga el juego y sus actualizaciones directamente en el teléfono, con **texturas HD activadas**.
+- **Opciones de rendimiento:** resolución del juego ajustable y límites Eco de **30, 40, 50 o 60 FPS**.
+- **Idiomas:** inglés, alemán, checo, polaco, ruso, italiano, español, chino simplificado, japonés, turco y árabe. Cambia el idioma de la aplicación, los controles táctiles y las notas de la versión en **Ajustes > Juego > Idioma**.
+- **Tutorial:** repite la introducción o abre la guía de controles táctiles desde los ajustes.
+
+> [!TIP]
+> **Se recomienda el modo Eco a 40 FPS** para reducir el calor y el consumo de batería. El rendimiento depende del dispositivo, los ajustes y la escena del juego.
+
+<details>
+<summary><strong>Usar un cliente copiado del PC</strong></summary>
+
+Copia la carpeta completa de instalación de LOTRO al teléfono o a una tarjeta SD. En **Archivos del juego > Elegir cliente**, selecciona la carpeta que contiene `LotroLauncher.exe` y los datos del juego.
+
+El launcher usa esos archivos y descarga las actualizaciones o los archivos que falten cuando sea necesario. Deja suficiente espacio libre para futuras actualizaciones.
+
+</details>
+
+<details>
+<summary><strong>Configurar las casillas táctiles</strong></summary>
+
+En la pantalla de selección de personaje, abre **Manage Plugins**, selecciona **Imito Touch UI** y activa la carga automática para tu personaje.
+
+En el juego, mantén pulsada una habilidad o un objeto y arrástralo a una casilla táctil. Toca la casilla para usarlo. **A, B y C** son páginas independientes. Usa **Edit** para mover el panel o cambiar su tamaño.
+
+Para el joystick y los botones que lo rodean, abre **Menú del juego > Mover y cambiar tamaño**.
+
+</details>
+
+## Capturas de pantalla
+
+![Pantalla de inicio de LOTRO Imito](../../assets/lotro-imito-launcher.png)
+
+![Ajustes de LOTRO Imito](../../assets/lotro-imito-settings.png)
+
+![Archivos del juego en LOTRO Imito](../../assets/lotro-imito-game-files.png)
+
+---
+
+Proyecto mantenido por **Mr Anonymz**. Proyecto comunitario no oficial, sin afiliación con Standing Stone Games, Daybreak Game Company ni los titulares de los derechos de El Señor de los Anillos. [Créditos y licencias de terceros](../../THIRD-PARTY-NOTICES.txt) · [Privacidad e informes](../PRIVACY.md).
