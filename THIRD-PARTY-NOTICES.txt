@@ -1,0 +1,29 @@
+LOTRO IMITO — THIRD-PARTY COMPONENTS
+
+LOTRO Imito is derived from the Imito compatibility work based on:
+
+Winlator — brunodev85 and contributors
+https://github.com/brunodev85/winlator
+https://github.com/brunodev85/winlator-app
+GNU Lesser General Public License 2.1.
+
+WoW Mobile — marcocastignoli and contributors
+https://github.com/marcocastignoli/wow-mobile
+GNU Lesser General Public License 2.1.
+
+Wine/Proton, FEX, DXVK and Vulkan driver components retain their
+respective upstream licenses. The exact binary/source provenance,
+modified source and license bundle will accompany the validated APK.
+No APK is currently distributed by this repository.
+
+The official LOTRO launcher and game belong to their respective rights
+holders. LOTRO game files, accounts and purchased content are not part
+of this repository. Distribution requirements for the prepared launcher
+and bundled components are part of the release review.
+
+The LOTRO UI integration uses the publisher-documented Turbine Lua API.
+The game and its trademarks are not licensed under this project's terms.
+
+Imito-specific original artwork and documentation:
+Copyright 2026 MrAnonymz. Third-party rights and open-source licenses
+are not overridden by this notice.

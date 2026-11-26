@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a problem with LOTRO Imito
+labels: [bug]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: LOTRO Imito version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: Samsung Galaxy S26 SM-S942B, Android version
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Explain what you were doing and what you expected. Do not include passwords or private account details.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, screenshot or video
+      description: Show how to reproduce the problem. Hide login details in attachments.
