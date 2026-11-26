@@ -9,7 +9,7 @@
   </tr></tbody>
 </table>
 
-![LOTRO Imito](assets/lotro-imito-launcher.png)
+![LOTRO Imito](assets/lotro-imito-banner.png)
 
 <h1 align="center">LOTRO Imito</h1>
 
@@ -68,6 +68,8 @@ For the joystick and surrounding buttons, open **Game menu > Move and resize con
 </details>
 
 ## Screenshots
+
+![LOTRO Imito launcher](assets/lotro-imito-launcher.png)
 
 ![LOTRO Imito settings](assets/lotro-imito-settings.png)
 
