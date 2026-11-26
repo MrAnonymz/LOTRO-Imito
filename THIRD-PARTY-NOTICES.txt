@@ -12,14 +12,12 @@ https://github.com/marcocastignoli/wow-mobile
 GNU Lesser General Public License 2.1.
 
 Wine/Proton, FEX, DXVK and Vulkan driver components retain their
-respective upstream licenses. The exact binary/source provenance,
-modified source and license bundle will accompany the validated APK.
-No APK is currently distributed by this repository.
+respective upstream licenses. Their licences apply independently of
+Imito-specific artwork and documentation.
 
 The official LOTRO launcher and game belong to their respective rights
 holders. LOTRO game files, accounts and purchased content are not part
-of this repository. Distribution requirements for the prepared launcher
-and bundled components are part of the release review.
+of this repository.
 
 The LOTRO UI integration uses the publisher-documented Turbine Lua API.
 The game and its trademarks are not licensed under this project's terms.
@@ -27,3 +25,10 @@ The game and its trademarks are not licensed under this project's terms.
 Imito-specific original artwork and documentation:
 Copyright 2026 MrAnonymz. Third-party rights and open-source licenses
 are not overridden by this notice.
+
+Title ring artwork: "One Ring Blender Render" by Peter J. Yost (2021).
+https://commons.wikimedia.org/wiki/File:One_Ring_Blender_Render.png
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+Original transparent PNG retained unchanged and displayed at heading size.
+This third-party artwork is excluded from Imito's original-artwork notice.

@@ -1,62 +1,57 @@
-<p align="center"><img src="assets/lotro-imito-icon.png" width="150" alt="LOTRO Imito" /></p>
+<h3 align="center">☕ Support development</h3>
+
+<p align="center">Enjoying LOTRO Imito? Help keep development going: <strong><a href="https://buymeacoffee.com/mranonymz">Buy Me a Coffee</a></strong> · <strong><a href="https://buy.stripe.com/fZu7sM8Gm4UA2XGaOIbII01">Donate via Stripe</a></strong></p>
+
+<p align="center"><img src="assets/lotro-imito-icon.png" width="140" alt="LOTRO Imito" /></p>
 
 <h1 align="center">LOTRO Imito</h1>
-<h3 align="center">Your journey to Middle-earth. On Android.</h3>
 
-**LOTRO Imito** brings the Windows version of **The Lord of the Rings Online** to Android, using the official LOTRO launcher for downloads, updates and sign-in. It builds on the device compatibility work in [WoW Imito](https://github.com/MrAnonymz/WoW-Imito), with controls and menus being adapted specifically for LOTRO.
+<h3 align="center">Your Middle-earth. Your character. Now on Android.</h3>
 
-## Development status
+Bring **The Lord of the Rings Online** to your Android device. The official LOTRO launcher handles game downloads, updates, sign-in and world selection. LOTRO Imito builds on the graphics compatibility and runtime work in [WoW Imito](https://github.com/MrAnonymz/WoW-Imito), with a launcher interface designed for touch.
 
-**Version 1.0.0 is in development. No public APK has been released yet.**
+<p align="center"><a href="https://github.com/MrAnonymz/LOTRO-Imito/releases/latest"><strong>Download APK</strong></a> · <a href="https://github.com/MrAnonymz/LOTRO-Imito/releases/latest"><strong>Latest patch notes</strong></a> · <a href="https://github.com/MrAnonymz/LOTRO-Imito/releases"><strong>All releases</strong></a></p>
 
-The official launcher runs on a Samsung Galaxy S26 (SM-S942B). Full game download with high-resolution data and continued downloading while minimized have been checked. In-world gameplay, touch controls and sustained 60 FPS are still being validated. Compatibility and performance results will be added after those tests.
+![LOTRO Imito home screen](assets/lotro-imito-launcher.png)
 
-![LOTRO Imito launcher](assets/lotro-imito-launcher.png)
+## Start playing
 
-## How it works
+**Android 12 or newer · ARM64 · 64-bit Android · Vulkan · 4 KB memory pages**
 
-1. Install LOTRO Imito and choose your language.
-2. Tap **PLAY**. Imito prepares the bundled launcher automatically; there is no Windows installation wizard to complete.
-3. Let the official launcher download the game and its high-resolution data. Updates use the same launcher.
-4. Sign in with your own LOTRO account, select your world and choose your character.
-5. Play using the LOTRO touch controls. A short guide explains movement, camera, quickslots and menus.
+1. Install LOTRO Imito and select your language. A short guide shows the main controls.
+2. Tap **PLAY**. The bundled official launcher opens automatically, without a Windows installation wizard.
+3. Download the game and its **high-resolution textures**. You can switch apps while downloading; keep LOTRO Imito running.
+4. Sign in with your own LOTRO account and select your world.
+5. Choose your character and enter Middle-earth.
 
-The last two steps and the touch guide are release requirements currently undergoing implementation and testing.
+Allow enough internal storage for the game, HD textures and future updates. An internet connection and your own LOTRO account are required. Expansions and subscriptions follow the normal LOTRO account rules.
 
-## Planned 1.0.0 features
+## Launcher features
 
-- **Official launcher:** game download, patching, account sign-in and world selection.
-- **High-resolution game data:** enabled automatically; in-game texture quality is configured separately and will be verified before release.
-- **Imito Touch UI for LOTRO:** movement, camera, quickslots and access to LOTRO menus, with movable and resizable controls.
-- **Eco mode:** a recommended 40 FPS limit for lower heat and battery use; a 60 FPS option for devices with sufficient performance.
-- **Device compatibility:** graphics checks and fixes inherited from WoW Imito, validated separately for LOTRO.
-- **Report a problem:** a description and limited device diagnostics sent to this repository after player confirmation, without requiring a GitHub account.
-- **Languages and updates:** translated application controls, an introductory guide and in-app release information.
+- **Official downloads and updates:** handled by the LOTRO launcher on the phone.
+- **High-resolution textures:** HD game data is enabled automatically.
+- **Eco mode:** a recommended **40 FPS** limit to reduce heat and battery use. Select another limit in Settings.
+- **Game resolution:** choose the rendering resolution that suits your device.
+- **A familiar Imito layout:** Game files at the top right; PLAY and Eco below; patch notes, support and Settings along the bottom.
+- **A replayable introduction:** **Settings → Show tutorial** explains the launcher with short, highlighted steps.
+- **Patch notes:** tap the app name and version. The GitHub link is always at the top.
 
-## Requirements
+The app and touch controls support **English, German, Czech, Polish, Russian, Italian, Spanish, Simplified Chinese, Japanese, Turkish and Arabic**. The official LOTRO launcher has its own language selector.
 
-The current development build requires **Android 12 or newer, ARM64 Android, Vulkan and a 4 KB memory page size**. The initial test device is a Galaxy S26 with 12 GB RAM. Minimum practical RAM, final storage requirements and additional devices will be documented from actual game tests.
+![LOTRO Imito settings](assets/lotro-imito-settings.png)
 
-Allow substantial free internal storage for the full game, high-resolution data and patching. An internet connection and your own LOTRO account are required. Game access and expansions are governed by LOTRO and your account entitlements.
+Frame limits are settings, not guaranteed performance. Actual FPS depends on the device, graphics settings and the scene.
 
-## Downloads and updates
+## Feedback and support
 
-Official releases will appear under [Releases](https://github.com/MrAnonymz/LOTRO-Imito/releases) after validation. **There is currently no published 1.0.0 download.** Avoid unofficial APKs or anyone asking for your LOTRO password outside the official launcher.
+[Report a bug](https://github.com/MrAnonymz/LOTRO-Imito/issues/new/choose) or [join a discussion](https://github.com/MrAnonymz/LOTRO-Imito/discussions). Include your device model, Android version, app version and what happened. A screenshot or short video helps; hide passwords and other private information.
 
-## Reporting a problem
+See [privacy and reports](docs/PRIVACY.md) for the handling of device diagnostics.
 
-During development, use [GitHub Issues](https://github.com/MrAnonymz/LOTRO-Imito/issues/new/choose). Include the device model, Android version, app version and the steps that caused the problem. Screenshots or a short video help; hide login details first.
+## About the project
 
-The in-app report relay is being prepared. It will be enabled and tested before release. It will send reports only to **LOTRO-Imito**, separately from WoW Imito. See [privacy and reports](docs/PRIVACY.md).
+LOTRO Imito uses the official launcher and normal keyboard and mouse input generated by your touches. Account credentials belong in the official launcher. It does not automate gameplay or bypass game protections.
 
-## Account and game controls
+An independent project by **MrAnonymz**, with thanks to the upstream open-source projects and players who help improve compatibility. LOTRO Imito is not affiliated with Standing Stone Games, Daybreak Game Company or the rights holders of The Lord of the Rings. Game names, assets and trademarks remain the property of their respective owners.
 
-LOTRO Imito uses the official launcher and normal keyboard/mouse input generated by your touches. The UI integration uses the documented LOTRO plugin API. It is not intended to automate gameplay, play unattended, bypass game protections or collect account credentials. There is no claim of publisher approval or a guarantee regarding account enforcement. Follow the current LOTRO rules.
-
-LOTRO Imito is an independent project, not affiliated with or endorsed by Standing Stone Games, Daybreak Game Company or the rights holders of The Lord of the Rings. Their game, names and trademarks remain theirs. See [third-party components](THIRD-PARTY-NOTICES.txt).
-
-## Support development
-
-If you would like to support work on Imito: [Buy Me a Coffee](https://buymeacoffee.com/mranonymz).
-
-Development and compatibility work: **MrAnonymz**, with thanks to the upstream open-source projects and players who provide useful reports.
+[Third-party components and licences](THIRD-PARTY-NOTICES.txt)
