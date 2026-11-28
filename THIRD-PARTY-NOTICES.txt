@@ -32,3 +32,12 @@ Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
 https://creativecommons.org/licenses/by-sa/4.0/
 Original transparent PNG retained unchanged and displayed at heading size.
 This third-party artwork is excluded from Imito's original-artwork notice.
+
+Android audio playback adapter
+Winlator/WoW Mobile contributors, LGPL-2.1.
+Complete modified source and preceding-version patch: patches/audio/.
+
+Wine runtime module provenance
+WineHQ Wine 10.0 i386 patch library and matching Wine OLE DB prefix module:
+source links, binary identities and integration scope in patches/runtime/.
+Original third-party licences remain in force.
