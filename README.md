@@ -32,7 +32,7 @@ Play **The Lord of the Rings Online** on Android with **Imito Touch UI**. The of
 
 1. Install LOTRO Imito, select your language and follow the short introduction.
 2. Tap **PLAY**. The official launcher is already included; no Windows installation wizard is needed.
-3. Let the launcher download the game and **HD textures**, or use a client copied from your PC through **Game files > Choose client**.
+3. Download the game and **HD textures** with the launcher, or copy your PC client to the phone or SD card. After storage access is allowed, LOTRO Imito finds it automatically.
 4. Sign in, select your world and choose your character.
 
 You can use other apps while the game downloads; keep LOTRO Imito running. App updates are offered automatically. Tap the app name/version for patch notes in your selected language.
@@ -64,7 +64,7 @@ Game files are downloaded separately. An internet connection and your own LOTRO 
 <details>
 <summary><strong>Use a client copied from your PC</strong></summary>
 
-Copy the complete LOTRO installation folder to your phone or SD card. In **Game files > Choose client**, select the folder containing `LotroLauncher.exe` and the game data.
+Copy the complete LOTRO folder anywhere on your phone or SD card. Allow storage access so the app can find it automatically. Choose client lets you search again or pick a folder yourself.
 
 The launcher uses those files and downloads updates or missing files as needed. Keep enough free storage for future updates.
 

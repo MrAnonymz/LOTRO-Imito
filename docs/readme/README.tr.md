@@ -32,7 +32,7 @@
 
 1. LOTRO Imito'yu yükleyin, dilinizi seçin ve kısa tanıtımı tamamlayın.
 2. **OYNA** düğmesine dokunun. Resmî başlatıcı zaten dahildir; Windows kurulum sihirbazını kullanmanız gerekmez.
-3. Başlatıcının oyunu ve **HD dokuları** indirmesini bekleyin veya **Oyun dosyaları > İstemci seç** üzerinden bilgisayarınızdan kopyaladığınız istemciyi kullanın.
+3. Oyunu ve **HD dokuları** başlatıcıyla indir veya PC istemcisini telefona ya da SD karta kopyala. Depolama erişimine izin verildiğinde LOTRO Imito otomatik olarak bulur.
 4. Oturum açın, dünyanızı ve karakterinizi seçin.
 
 Oyun indirilirken diğer uygulamaları kullanabilirsiniz; LOTRO Imito çalışmaya devam etsin. Uygulama güncellemeleri otomatik olarak sunulur. Seçtiğiniz dildeki sürüm notlarını okumak için uygulama adına veya sürümüne dokunun.
@@ -64,7 +64,7 @@ Oyun dosyaları ayrıca indirilir. İnternet bağlantısı ve kendi LOTRO hesab�
 <details>
 <summary><strong>Bilgisayardan kopyalanan istemciyi kullanma</strong></summary>
 
-LOTRO kurulum klasörünün tamamını telefonunuza veya SD karta kopyalayın. **Oyun dosyaları > İstemci seç** bölümünden `LotroLauncher.exe` ve oyun verilerinin bulunduğu klasörü seçin.
+LOTRO klasörünün tamamını telefona veya SD karta kopyala. Otomatik bulunması için depolama erişimine izin ver. İstemci seç ile yeniden arayabilir veya klasörü kendin seçebilirsin.
 
 Başlatıcı bu dosyaları kullanır ve gerektiğinde güncellemeleri veya eksik dosyaları indirir. Gelecekteki güncellemeler için yeterli boş depolama alanı bırakın.
 
