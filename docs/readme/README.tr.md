@@ -61,7 +61,7 @@ Başlatıcı bu dosyaları kullanır ve gerektiğinde güncellemeleri veya eksik
 <details>
 <summary><strong>Dokunmatik kısayol yuvalarını ayarlama</strong></summary>
 
-Karakter seçimi ekranında **Manage Plugins** bölümünü açın, **Imito Touch UI** seçeneğini seçin ve karakteriniz için otomatik yüklemeyi etkinleştirin.
+Bir dünyaya ilk kez girdiğinizde karakterinizle oyuna girin. Kontroller yoksa Touch UI'ı aç düğmesine dokunun. Sonraki girişte otomatik yüklenir. Kısa rehberi izleyin.
 
 Oyunda bir beceriye veya eşyaya basılı tutup dokunmatik yuvaya sürükleyin. Kullanmak için yuvaya dokunun. **A, B ve C** ayrı sayfalardır. Paneli taşımak veya boyutlandırmak için **Edit** seçeneğini kullanın.
 

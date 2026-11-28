@@ -61,7 +61,7 @@ Launcher użyje tych plików i w razie potrzeby pobierze aktualizacje lub brakuj
 <details>
 <summary><strong>Konfiguracja dotykowych slotów</strong></summary>
 
-Na ekranie wyboru postaci otwórz **Manage Plugins**, wybierz **Imito Touch UI** i włącz automatyczne ładowanie dla swojej postaci.
+Przy pierwszej wizycie w świecie wejdź do gry postacią. Jeśli brakuje sterowania, dotknij Włącz Touch UI. Następnym razem załaduje się automatycznie. Przejdź krótki samouczek.
 
 W grze przytrzymaj umiejętność lub przedmiot i przeciągnij do dotykowego slotu. Dotknij slotu, aby go użyć. **A, B i C** to osobne strony. Użyj **Edit**, aby przesunąć panel lub zmienić jego rozmiar.
 

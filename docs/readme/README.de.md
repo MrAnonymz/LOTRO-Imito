@@ -61,7 +61,7 @@ Der Launcher verwendet diese Dateien und lädt bei Bedarf Updates oder fehlende 
 <details>
 <summary><strong>Touch-Schnellzugriffsplätze einrichten</strong></summary>
 
-Öffne bei der Charakterauswahl **Manage Plugins**, wähle **Imito Touch UI** und aktiviere das automatische Laden für deinen Charakter.
+Betritt die Spielwelt mit deinem Charakter. Falls die Steuerung beim ersten Besuch fehlt, tippe auf Touch UI aktivieren. Beim nächsten Mal lädt sie automatisch. Folge der kurzen Anleitung.
 
 Halte im Spiel eine Fertigkeit oder einen Gegenstand gedrückt und ziehe sie oder ihn in einen Touch-Platz. Tippe zum Verwenden auf den Platz. **A, B und C** sind getrennte Seiten. Mit **Edit** kannst du das Panel verschieben oder skalieren.
 

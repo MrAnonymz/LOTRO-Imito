@@ -61,7 +61,7 @@ Il launcher usa questi file e scarica aggiornamenti o file mancanti quando neces
 <details>
 <summary><strong>Configurare gli slot touch</strong></summary>
 
-Nella schermata di scelta del personaggio, apri **Manage Plugins**, seleziona **Imito Touch UI** e attiva il caricamento automatico per il tuo personaggio.
+La prima volta in un mondo, entra con il personaggio e tocca Attiva Touch UI se mancano i comandi. La prossima volta si caricherà automaticamente. Segui la breve guida.
 
 Nel gioco, tieni premuta un'abilità o un oggetto e trascinalo in uno slot touch. Tocca lo slot per usarlo. **A, B e C** sono pagine separate. Usa **Edit** per spostare o ridimensionare il pannello.
 

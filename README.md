@@ -61,7 +61,7 @@ The launcher uses those files and downloads updates or missing files as needed. 
 <details>
 <summary><strong>Set up the touch quickslots</strong></summary>
 
-At character selection, open **Manage Plugins**, select **Imito Touch UI** and enable automatic loading for your character.
+On your first visit to a world, enter with your character and tap Enable Touch UI if the controls are missing. It will load automatically next time. Follow the short guide.
 
 In the game, hold a skill or item and drag it into a touch slot. Tap a slot to use it. **A, B and C** are separate pages. Use **Edit** to move or resize the panel.
 

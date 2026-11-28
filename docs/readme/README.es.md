@@ -61,7 +61,7 @@ El launcher usa esos archivos y descarga las actualizaciones o los archivos que 
 <details>
 <summary><strong>Configurar las casillas táctiles</strong></summary>
 
-En la pantalla de selección de personaje, abre **Manage Plugins**, selecciona **Imito Touch UI** y activa la carga automática para tu personaje.
+La primera vez en un mundo, entra con tu personaje y toca Activar Touch UI si faltan los controles. La próxima vez se cargará automáticamente. Sigue la breve guía.
 
 En el juego, mantén pulsada una habilidad o un objeto y arrástralo a una casilla táctil. Toca la casilla para usarlo. **A, B y C** son páginas independientes. Usa **Edit** para mover el panel o cambiar su tamaño.
 

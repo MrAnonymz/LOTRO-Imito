@@ -61,7 +61,7 @@ Launcher použije tyto soubory a podle potřeby stáhne aktualizace nebo chyběj
 <details>
 <summary><strong>Nastavení dotykových slotů</strong></summary>
 
-Na obrazovce výběru postavy otevřete **Manage Plugins**, vyberte **Imito Touch UI** a zapněte automatické načítání pro svou postavu.
+Při první návštěvě světa vstupte s postavou do hry. Pokud chybí ovládání, klepněte na Zapnout Touch UI. Příště se načte automaticky. Projděte krátkého průvodce.
 
 Ve hře podržte dovednost nebo předmět a přetáhněte je do dotykového slotu. Klepnutím na slot je použijete. **A, B a C** jsou samostatné stránky. Volbou **Edit** můžete panel přesunout nebo změnit jeho velikost.
 
