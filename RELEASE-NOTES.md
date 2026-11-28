@@ -1,18 +1,37 @@
 # LOTRO Imito 1.0.0
 
-- Ready-to-use official LOTRO launcher: download, update, sign in and choose your world.
-- Download the game and HD textures on your phone, including while using another app.
-- Use a client copied from your PC through Game files → Choose client.
-- Touch joystick, camera, chat, bags and shortcuts to LOTRO menus.
-- Move and resize the touch controls; your layout is saved.
-- Imito Touch UI quickslots with separate A/B/C pages, drag-and-drop assignment and character-specific settings.
-- Assign items from bags or equipped gear to item slots; assignment does not use or consume them.
-- Insert real item links into a chat draft with touch controls, then send the message yourself.
-- Recommended Eco mode at 40 FPS, adjustable frame limit and game resolution.
-- A replayable introduction and touch controls guide in 11 languages.
-- Send problem reports from Settings and open the resulting GitHub issue.
-- In-app update notifications and localised patch notes.
-- Added Turnip compatibility settings for Adreno 710/720/732 and Samsung devices with Adreno 740.
-- Adjusted Qualcomm texture decoding while preserving the existing Mali and Xclipse fixes.
-- Fixed audio-buffer recovery that could worsen crackling after an underrun; playback now has room to adapt under load.
-- Skill and item icons fill the inside of their rounded frames, including after resizing. Each A/B/C page has its own three item slots; existing assignments are preserved.
+**Your Middle-earth. Your character. Now on Android.**
+
+Play **The Lord of the Rings Online** on your Android phone or tablet with **Imito Touch UI**. Use your own account, worlds and characters through the official LOTRO launcher. No PC is needed while playing.
+
+**[Download LOTRO Imito APK](https://github.com/MrAnonymz/LOTRO-Imito/releases/download/v1.0.0/LOTRO-Imito.apk)**
+
+## Requirements
+
+- **Android 12 or newer**, an ARM64 processor and 64-bit Android.
+- A compatible **Vulkan GPU**; this runtime requires **4 KB Android memory pages**.
+- **8 GB RAM and 60 GB of free storage recommended** for setup with HD textures; allow extra room for game updates.
+- Your own LOTRO account and an internet connection.
+
+**The launcher is included; the full game is downloaded separately.**
+
+## Start playing
+
+1. Install the APK, choose your language and follow the short introduction.
+2. Tap **PLAY** to open the ready-to-use official launcher. It downloads the game, HD textures and updates.
+3. Already have the game on PC? Copy the complete installation to your phone or SD card and select it in **Game files → Choose client**.
+4. Sign in, choose your world and enter with your character. On a new world, tap **Enable Touch UI** if prompted; later visits load it automatically.
+
+Downloads can continue while you use another app. Keep LOTRO Imito running.
+
+## Imito Touch UI
+
+- Touch joystick and camera controls, targeting, jumping, bags and LOTRO menu shortcuts.
+- Separate **A/B/C** skill and item pages with drag-and-drop assignment.
+- Movable, resizable controls and saved character layouts.
+- Chat, pinnable chat history, item links and a replayable controls tutorial.
+- Adjustable resolution and **30, 40, 50 or 60 FPS** Eco limits. **40 FPS is recommended** for lower heat and battery use.
+- App, touch controls and patch notes in **11 languages**.
+- In-app updates and **Settings → Report a problem** with a link to the GitHub report.
+
+**[Learn more](https://github.com/MrAnonymz/LOTRO-Imito#readme)** · **[Report a problem](https://github.com/MrAnonymz/LOTRO-Imito/issues/new/choose)**

@@ -37,6 +37,18 @@
 
 Oyun indirilirken diğer uygulamaları kullanabilirsiniz; LOTRO Imito çalışmaya devam etsin. Uygulama güncellemeleri otomatik olarak sunulur. Seçtiğiniz dildeki sürüm notlarını okumak için uygulama adına veya sürümüne dokunun.
 
+## Sistem gereksinimleri
+
+Android 12 veya üzeri, ARM64 işlemci, 64 bit Android ve uyumlu Vulkan GPU gerekir. Çalışma ortamı 4 KB Android bellek sayfaları gerektirir.
+
+HD dokularla kurulum için **8 GB RAM ve 60 GB boş alan** önerilir. Oyun güncellemeleri için ek alan bırakın. Bu öneriler belirli bir FPS değerini garanti etmez.
+
+Oyun dosyaları ayrıca indirilir. İnternet bağlantısı ve kendi LOTRO hesabınız gereklidir.
+
+| Doğrulanan cihaz | GPU | Oyun dünyasında test |
+| --- | --- | :---: |
+| Samsung Galaxy S26 (SM-S942B) | Xclipse 960 | ✅ |
+
 ## Özellikler ve kontroller
 
 - **Imito Touch UI:** joystick, kamera kontrolleri, sohbet, çantalar ve LOTRO menülerine kısayollar. Kontrolleri ekranınıza göre taşıyabilir ve boyutlandırabilirsiniz.

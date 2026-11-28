@@ -37,6 +37,18 @@ Gioca a **The Lord of the Rings Online** su Android con **Imito Touch UI**. Il l
 
 Puoi usare altre app mentre scarichi il gioco; lascia LOTRO Imito in esecuzione. Gli aggiornamenti dell'app vengono proposti automaticamente. Tocca il nome o la versione dell'app per leggere le note di rilascio nella lingua scelta.
 
+## Requisiti di sistema
+
+Android 12 o successivo, processore ARM64, Android a 64 bit e GPU Vulkan compatibile. Il runtime richiede pagine di memoria Android da 4 KB.
+
+Per l’installazione con texture HD consigliamo **8 GB di RAM e 60 GB liberi**. Lascia spazio aggiuntivo per gli aggiornamenti. Questi consigli non garantiscono un determinato frame rate.
+
+I file di gioco si scaricano separatamente. Servono internet e un account LOTRO personale.
+
+| Dispositivo verificato | GPU | Test nel mondo di gioco |
+| --- | --- | :---: |
+| Samsung Galaxy S26 (SM-S942B) | Xclipse 960 | ✅ |
+
 ## Funzioni e controlli
 
 - **Imito Touch UI:** joystick, controlli della telecamera, chat, borse e scorciatoie ai menu di LOTRO. Sposta e ridimensiona i controlli per adattarli allo schermo.
