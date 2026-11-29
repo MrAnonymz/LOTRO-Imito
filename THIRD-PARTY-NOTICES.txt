@@ -25,6 +25,9 @@ The game and its trademarks are not licensed under this project's terms.
 Imito-specific original artwork and documentation:
 Copyright 2026 MrAnonymz. Third-party rights and open-source licenses
 are not overridden by this notice.
+Original Imito code, Touch UI, artwork and documentation not covered by a
+separate licence are governed by COPYRIGHT.txt. Redistribution and reuse of
+that material require prior written permission, subject to its exceptions.
 
 Title ring artwork: "One Ring Blender Render" by Peter J. Yost (2021).
 https://commons.wikimedia.org/wiki/File:One_Ring_Blender_Render.png

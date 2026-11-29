@@ -43,7 +43,7 @@ Android 12 or newer, an ARM64 processor, 64-bit Android and a compatible Vulkan 
 
 LOTRO shares the graphics compatibility code from WoW Imito's 64-bit runtime and checks the system driver or a suitable bundled Turnip/PanVK driver. It still requires a working Vulkan path; the OpenGL/VirGL fallback used by older WoW clients is not available in this build.
 
-Allow **60 GB of free storage** for setup with HD textures, plus room for updates. An Android RAM minimum has not yet been established by testing. Performance depends on the device, settings and scene.
+Allow **60 GB of free storage** for setup with HD textures, plus room for updates. Recommended: 6 GB RAM. 4 GB may work, but has not been tested. Performance depends on the device, settings and scene.
 
 Game files are downloaded separately. An internet connection and your own LOTRO account are required.
 

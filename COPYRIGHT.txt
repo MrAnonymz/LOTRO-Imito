@@ -1,0 +1,30 @@
+LOTRO IMITO - COPYRIGHT AND DISTRIBUTION NOTICE
+Copyright (c) 2026 MrAnonymz. All rights reserved in original Imito material.
+
+This notice applies only to original Imito material owned by MrAnonymz that is
+not subject to a separate third-party or open-source licence, including the
+original Imito Touch UI implementation, original artwork and documentation.
+
+You may download official LOTRO Imito releases from
+https://github.com/MrAnonymz/LOTRO-Imito and install and use them personally.
+You may share links to the official repository and official download pages.
+
+Except where applicable law or a separate licence permits otherwise, prior
+written permission from MrAnonymz is required to redistribute, mirror, sell,
+repackage or publish modified copies of the original Imito material, or to
+copy or reuse its code, artwork, documentation or Touch UI in another product.
+Publishing the official app for download does not grant those permissions.
+
+THIRD-PARTY AND OPEN-SOURCE EXCEPTIONS
+This notice does not restrict rights granted by third-party licences,
+including the LGPL, GPL, MIT, BSD and Creative Commons licences where they
+apply. Those licences continue to govern their respective components and
+covered modifications. Any reverse engineering or modification permitted by
+applicable law or those licences remains permitted. Copyright and licence
+notices belonging to upstream authors must be retained.
+
+The official LOTRO launcher, game, trademarks and other third-party content
+belong to their respective rights holders and are excluded from this notice.
+See THIRD-PARTY-NOTICES.txt and the component licences for attribution and terms.
+
+To request permission, contact MrAnonymz through the official GitHub repository.
