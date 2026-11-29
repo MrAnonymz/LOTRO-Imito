@@ -1,3 +1,16 @@
+# LOTRO Imito 1.0.1
+
+- Reduced unnecessary Touch UI redraws when moving with the joystick and rotating the camera together.
+- Fixed texture quality being reset to **Very High** at every launch. Your chosen quality now stays saved.
+- Graphics are set to **Low** once on the first launch after this update. Later changes made in the game are preserved.
+- The default remains **HD resolution fitted to your display**. HD texture files remain available if you choose to increase quality.
+
+The Motorola Edge 70 Max performance report is still under investigation; these changes have not yet been verified on that device.
+
+[Report a problem](https://github.com/MrAnonymz/LOTRO-Imito/issues/new/choose) if the issue continues, or use **Settings → Report a problem** in the app.
+
+---
+
 # LOTRO Imito 1.0.0
 
 **Your Middle-earth. Your character. Now on Android.**
