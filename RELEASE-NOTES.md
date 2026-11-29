@@ -1,3 +1,13 @@
+# LOTRO Imito 1.0.2 - Quick Fix
+
+- Camera movement now combines high-rate touch samples before sending them to the game, preserving the complete turn while reducing input overhead when using the joystick and camera together.
+- Problem reports now include recent game frame timings, free RAM, memory pressure, battery temperature and thermal status, plus the Vulkan driver and display-fitted resolution.
+- HD resolution fitted to your display and the Low graphics defaults from 1.0.1 remain in place.
+
+This update targets the reported movement/camera stutter. The result on the reporting Motorola Edge 70 Max is not yet verified. If stuttering continues, use **Settings → Report a problem** just after it happens so the new measurements are included.
+
+---
+
 # LOTRO Imito 1.0.1
 
 - Reduced unnecessary Touch UI redraws when moving with the joystick and rotating the camera together.
