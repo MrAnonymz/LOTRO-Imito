@@ -81,13 +81,24 @@ Joystick ve çevresindeki düğmeler için **Oyun menüsü > Kontrolleri taşı 
 
 </details>
 
-## Ekran görüntüleri
+## Oyun ekran görüntüleri
+
+![LOTRO Imito — Hedef seçimi ve sohbet](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — Orta Dünya’yı keşfetme](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — Seyahat noktaları](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>Uygulama ekranları</strong></summary>
 
 ![LOTRO Imito ana ekranı](../../assets/lotro-imito-launcher.png)
 
 ![LOTRO Imito ayarları](../../assets/lotro-imito-settings.png)
 
 ![LOTRO Imito oyun dosyaları](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

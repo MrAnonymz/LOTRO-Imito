@@ -81,13 +81,24 @@ Android 12 或更高版本、ARM64 处理器、64 位 Android 和兼容 Vulkan �
 
 </details>
 
-## 屏幕截图
+## 游戏截图
+
+![LOTRO Imito — 目标选择与聊天](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — 探索中土世界](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — 旅行目的地](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>应用界面</strong></summary>
 
 ![LOTRO Imito 主界面](../../assets/lotro-imito-launcher.png)
 
 ![LOTRO Imito 设置](../../assets/lotro-imito-settings.png)
 
 ![LOTRO Imito 游戏文件](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

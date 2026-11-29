@@ -83,13 +83,24 @@
 
 </details>
 
-## لقطات الشاشة
+## لقطات من اللعبة
+
+![LOTRO Imito — اختيار الهدف والدردشة](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — استكشاف الأرض الوسطى](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — وجهات السفر](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>شاشات التطبيق</strong></summary>
 
 ![الشاشة الرئيسية لتطبيق LOTRO Imito](../../assets/lotro-imito-launcher.png)
 
 ![إعدادات LOTRO Imito](../../assets/lotro-imito-settings.png)
 
 ![ملفات اللعبة في LOTRO Imito](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

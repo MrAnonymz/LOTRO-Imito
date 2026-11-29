@@ -81,13 +81,24 @@ LOTROフォルダー全体を端末やSDカードの好きな場所にコピー�
 
 </details>
 
-## スクリーンショット
+## ゲームプレイのスクリーンショット
+
+![LOTRO Imito — ターゲット選択とチャット](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — 中つ国の探索](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — 旅の目的地](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>アプリ画面</strong></summary>
 
 ![LOTRO Imito のホーム画面](../../assets/lotro-imito-launcher.png)
 
 ![LOTRO Imito の設定](../../assets/lotro-imito-settings.png)
 
 ![LOTRO Imito のゲームファイル画面](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

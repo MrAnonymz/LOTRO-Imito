@@ -81,13 +81,24 @@ Para el joystick y los botones que lo rodean, abre **Menú del juego > Mover y c
 
 </details>
 
-## Capturas de pantalla
+## Capturas del juego
+
+![LOTRO Imito — Selección de objetivo y chat](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — Explorando la Tierra Media](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — Destinos de viaje](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>Pantallas de la aplicación</strong></summary>
 
 ![Pantalla de inicio de LOTRO Imito](../../assets/lotro-imito-launcher.png)
 
 ![Ajustes de LOTRO Imito](../../assets/lotro-imito-settings.png)
 
 ![Archivos del juego en LOTRO Imito](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

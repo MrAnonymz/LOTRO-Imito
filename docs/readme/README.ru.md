@@ -81,13 +81,24 @@ Android 12 или новее, процессор ARM64, 64-разрядный An
 
 </details>
 
-## Скриншоты
+## Скриншоты игры
+
+![LOTRO Imito — Выбор цели и чат](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — Исследование Средиземья](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — Места назначения](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>Экраны приложения</strong></summary>
 
 ![Главный экран LOTRO Imito](../../assets/lotro-imito-launcher.png)
 
 ![Настройки LOTRO Imito](../../assets/lotro-imito-settings.png)
 
 ![Файлы игры в LOTRO Imito](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

@@ -81,13 +81,24 @@ For the joystick and surrounding buttons, open **Game menu > Move and resize con
 
 </details>
 
-## Screenshots
+## Gameplay screenshots
+
+![LOTRO Imito — Targeting and chat](assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — Exploring Middle-earth](assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — Travel destinations](assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>App screens</strong></summary>
 
 ![LOTRO Imito launcher](assets/lotro-imito-launcher.png)
 
 ![LOTRO Imito settings](assets/lotro-imito-settings.png)
 
 ![LOTRO Imito game files](assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

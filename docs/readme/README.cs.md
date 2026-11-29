@@ -81,13 +81,24 @@ Pro joystick a okolní tlačítka otevřete **Herní menu > Přesunout a zvětš
 
 </details>
 
-## Snímky obrazovky
+## Snímky ze hry
+
+![LOTRO Imito — Výběr cíle a chat](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — Průzkum Středozemě](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — Cestovní cíle](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>Obrazovky aplikace</strong></summary>
 
 ![Úvodní obrazovka LOTRO Imito](../../assets/lotro-imito-launcher.png)
 
 ![Nastavení LOTRO Imito](../../assets/lotro-imito-settings.png)
 
 ![Herní soubory v LOTRO Imito](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

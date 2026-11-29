@@ -81,13 +81,24 @@ Per il joystick e i pulsanti circostanti, apri **Menu di gioco > Sposta e ridime
 
 </details>
 
-## Schermate
+## Schermate di gioco
+
+![LOTRO Imito — Selezione del bersaglio e chat](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — Esplorazione della Terra di Mezzo](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — Destinazioni di viaggio](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>Schermate dell’app</strong></summary>
 
 ![Schermata iniziale di LOTRO Imito](../../assets/lotro-imito-launcher.png)
 
 ![Impostazioni di LOTRO Imito](../../assets/lotro-imito-settings.png)
 
 ![File di gioco in LOTRO Imito](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

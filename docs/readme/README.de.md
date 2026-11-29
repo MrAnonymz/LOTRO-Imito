@@ -81,13 +81,24 @@ Für den Joystick und die umliegenden Tasten öffne **Spielmenü > Steuerung ver
 
 </details>
 
-## Screenshots
+## Screenshots aus dem Spiel
+
+![LOTRO Imito — Zielauswahl und Chat](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — Mittelerde erkunden](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — Reiseziele](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>App-Ansichten</strong></summary>
 
 ![LOTRO Imito Startbildschirm](../../assets/lotro-imito-launcher.png)
 
 ![LOTRO Imito Einstellungen](../../assets/lotro-imito-settings.png)
 
 ![LOTRO Imito Spieldateien](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 

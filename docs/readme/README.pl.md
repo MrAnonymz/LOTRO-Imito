@@ -81,13 +81,24 @@ Dla joysticka i przycisków wokół niego otwórz **Menu gry > Przesuń i skaluj
 
 </details>
 
-## Zrzuty ekranu
+## Zrzuty ekranu z gry
+
+![LOTRO Imito — Wybór celu i czat](../../assets/screenshots/gameplay-01.png)
+
+![LOTRO Imito — Odkrywanie Śródziemia](../../assets/screenshots/gameplay-02.png)
+
+![LOTRO Imito — Cele podróży](../../assets/screenshots/gameplay-03.png)
+
+<details>
+<summary><strong>Ekrany aplikacji</strong></summary>
 
 ![Ekran główny LOTRO Imito](../../assets/lotro-imito-launcher.png)
 
 ![Ustawienia LOTRO Imito](../../assets/lotro-imito-settings.png)
 
 ![Pliki gry w LOTRO Imito](../../assets/lotro-imito-game-files.png)
+
+</details>
 
 ---
 
