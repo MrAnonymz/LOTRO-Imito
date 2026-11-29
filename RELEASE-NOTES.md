@@ -10,8 +10,12 @@ Play **The Lord of the Rings Online** on your Android phone or tablet with **Imi
 
 - **Android 12 or newer**, an ARM64 processor and 64-bit Android.
 - A compatible **Vulkan GPU** and **4 KB Android memory pages**.
-- **8 GB RAM and 60 GB free storage recommended** for setup with HD textures. Leave extra room for updates.
+- Allow **60 GB of free storage** for setup with HD textures, plus room for updates.
 - Your own LOTRO account and an internet connection.
+
+LOTRO shares the graphics compatibility code from WoW Imito's 64-bit runtime and checks the system driver or a suitable bundled Turnip/PanVK driver. It still requires a working Vulkan path; the OpenGL/VirGL fallback used by older WoW clients is not available in this build.
+
+An Android RAM minimum has not yet been established by testing. The PC game's RAM requirements do not establish the Android app's requirements.
 
 The official launcher is included. **The game and HD textures are downloaded separately.** Performance depends on your device and the scene.
 

@@ -41,7 +41,9 @@ Puedes usar otras aplicaciones mientras se descarga el juego; mantén LOTRO Imit
 
 Android 12 o posterior, procesador ARM64, Android de 64 bits y GPU compatible con Vulkan. El entorno requiere páginas de memoria de Android de 4 KB.
 
-Para instalar con texturas HD recomendamos **8 GB de RAM y 60 GB libres**. Deja espacio adicional para actualizaciones. Estas recomendaciones no garantizan una tasa de FPS concreta.
+LOTRO comparte el código de compatibilidad gráfica del entorno de 64 bits de WoW Imito y comprueba el controlador del sistema o un controlador Turnip/PanVK incluido adecuado. Sigue necesitando Vulkan funcional; la alternativa OpenGL/VirGL de los clientes antiguos de WoW no está disponible en esta versión.
+
+Reserva **60 GB libres** para la instalación con texturas HD, más espacio para actualizaciones. Aún no se ha establecido mediante pruebas un mínimo de RAM para Android. El rendimiento depende del dispositivo, los ajustes y la escena.
 
 Los archivos del juego se descargan por separado. Se necesitan internet y una cuenta propia de LOTRO.
 

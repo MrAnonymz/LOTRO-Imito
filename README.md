@@ -41,7 +41,9 @@ You can use other apps while the game downloads; keep LOTRO Imito running. App u
 
 Android 12 or newer, an ARM64 processor, 64-bit Android and a compatible Vulkan GPU. This runtime requires 4 KB Android memory pages.
 
-Recommended for setup: **8 GB RAM and 60 GB free storage** with HD textures. Leave extra space for game updates. These recommendations do not guarantee a particular frame rate.
+LOTRO shares the graphics compatibility code from WoW Imito's 64-bit runtime and checks the system driver or a suitable bundled Turnip/PanVK driver. It still requires a working Vulkan path; the OpenGL/VirGL fallback used by older WoW clients is not available in this build.
+
+Allow **60 GB of free storage** for setup with HD textures, plus room for updates. An Android RAM minimum has not yet been established by testing. Performance depends on the device, settings and scene.
 
 Game files are downloaded separately. An internet connection and your own LOTRO account are required.
 

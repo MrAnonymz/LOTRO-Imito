@@ -41,7 +41,9 @@ Podczas pobierania gry możesz korzystać z innych aplikacji; pozostaw LOTRO Imi
 
 Android 12 lub nowszy, procesor ARM64, 64-bitowy Android i zgodne GPU z Vulkanem. Środowisko wymaga stron pamięci Androida o rozmiarze 4 KB.
 
-Do instalacji z teksturami HD zalecamy **8 GB RAM i 60 GB wolnego miejsca**. Zostaw zapas na aktualizacje gry. Zalecenia nie gwarantują określonej liczby FPS.
+LOTRO korzysta z kodu zgodności grafiki 64-bitowego środowiska WoW Imito i sprawdza sterownik systemowy lub odpowiedni dołączony sterownik Turnip/PanVK. Nadal wymaga działającego Vulkana; tryb awaryjny OpenGL/VirGL starszych klientów WoW nie jest dostępny w tej wersji.
+
+Na instalację z teksturami HD przeznacz **60 GB wolnego miejsca** oraz zapas na aktualizacje. Minimalna ilość RAM dla Androida nie została jeszcze ustalona w testach. Wydajność zależy od urządzenia, ustawień i sceny.
 
 Pliki gry są pobierane osobno. Potrzebne są internet i własne konto LOTRO.
 

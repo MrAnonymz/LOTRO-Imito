@@ -41,7 +41,9 @@ Oyun indirilirken diğer uygulamaları kullanabilirsiniz; LOTRO Imito çalışma
 
 Android 12 veya üzeri, ARM64 işlemci, 64 bit Android ve uyumlu Vulkan GPU gerekir. Çalışma ortamı 4 KB Android bellek sayfaları gerektirir.
 
-HD dokularla kurulum için **8 GB RAM ve 60 GB boş alan** önerilir. Oyun güncellemeleri için ek alan bırakın. Bu öneriler belirli bir FPS değerini garanti etmez.
+LOTRO, WoW Imito’nun 64 bit çalışma ortamındaki grafik uyumluluğu kodunu kullanır ve sistem sürücüsünü veya uygun yerleşik Turnip/PanVK sürücüsünü kontrol eder. Çalışan Vulkan hâlâ gereklidir; eski WoW istemcilerinin OpenGL/VirGL yedek modu bu sürümde mevcut değildir.
+
+HD dokularla kurulum için **60 GB boş alan** ve güncellemeler için ek alan ayırın. Android için en düşük RAM miktarı henüz testlerle belirlenmemiştir. Performans cihaza, ayarlara ve sahneye bağlıdır.
 
 Oyun dosyaları ayrıca indirilir. İnternet bağlantısı ve kendi LOTRO hesabınız gereklidir.
 
