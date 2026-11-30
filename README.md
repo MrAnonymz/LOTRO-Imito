@@ -10,6 +10,13 @@
     <td align="center"><a href="https://buy.stripe.com/fZu7sM8Gm4UA2XGaOIbII01"><img width="158" height="180" alt="Stripe donation QR code" src="assets/stripe-qr.png" /></a></td>
   </tr></tbody>
 </table>
+<p align="center">Also check out WoW Imito - https://github.com/MrAnonymz/WoW-Imito</p>
+
+
+
+
+
+
 
 ![LOTRO Imito](assets/lotro-imito-banner.png)
 
